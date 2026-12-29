@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Timer settings: durations, rounds per cycle, daily goal -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/spacing_l"
+    android:paddingTop="@dimen/spacing_s"
+    android:paddingEnd="@dimen/spacing_l">
+
+    <LinearLayout style="@style/LockIn.SettingRow">
+
+        <TextView
+            style="@style/LockIn.Text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/spacing_m"
+            android:layout_weight="1"
+            android:text="@string/settings_focus" />
+
+        <EditText
+            android:id="@+id/et_focus"
+            style="@style/LockIn.SettingInput"
+            android:importantForAutofill="no" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/LockIn.SettingRow">
+
+        <TextView
+            style="@style/LockIn.Text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/spacing_m"
+            android:layout_weight="1"
+            android:text="@string/settings_short" />
+
+        <EditText
+            android:id="@+id/et_short"
+            style="@style/LockIn.SettingInput"
+            android:importantForAutofill="no" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/LockIn.SettingRow">
+
+        <TextView
+            style="@style/LockIn.Text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/spacing_m"
+            android:layout_weight="1"
+            android:text="@string/settings_long" />
+
+        <EditText
+            android:id="@+id/et_long"
+            style="@style/LockIn.SettingInput"
+            android:importantForAutofill="no" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/LockIn.SettingRow">
+
+        <TextView
+            style="@style/LockIn.Text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/spacing_m"
+            android:layout_weight="1"
+            android:text="@string/settings_rounds" />
+
+        <EditText
+            android:id="@+id/et_rounds"
+            style="@style/LockIn.SettingInput"
+            android:importantForAutofill="no" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/LockIn.SettingRow">
+
+        <TextView
+            style="@style/LockIn.Text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/spacing_m"
+            android:layout_weight="1"
+            android:text="@string/settings_goal" />
+
+        <EditText
+            android:id="@+id/et_goal"
+            style="@style/LockIn.SettingInput"
+            android:importantForAutofill="no" />
+    </LinearLayout>
+</LinearLayout>

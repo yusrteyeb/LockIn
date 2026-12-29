@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Arabic -->
+<resources>
+    <string name="tagline">خطّط ليومك، ركّز، وتقدّم.</string>
+
+    <!-- Common -->
+    <string name="btn_save">حفظ</string>
+    <string name="btn_cancel">إلغاء</string>
+    <string name="btn_delete">حذف</string>
+    <string name="btn_edit">تعديل</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_settings">الإعدادات</string>
+    <string name="cd_logout">تسجيل الخروج</string>
+    <string name="cd_toggle_done">تحديد كمنجزة</string>
+    <string name="cd_prev_week">الأسبوع السابق</string>
+    <string name="cd_decrease">إنقاص</string>
+    <string name="cd_increase">زيادة</string>
+    <string name="cd_next_week">الأسبوع التالي</string>
+
+    <!-- Errors -->
+    <string name="error_required">حقل إلزامي</string>
+    <string name="error_email">بريد إلكتروني غير صالح</string>
+    <string name="error_password_short">6 أحرف على الأقل</string>
+    <string name="error_password_match">كلمتا المرور غير متطابقتين</string>
+    <string name="error_name">حروف فقط</string>
+    <string name="error_login">البريد الإلكتروني أو كلمة المرور غير صحيحة</string>
+    <string name="error_network">تعذّر الاتصال بالخادم</string>
+    <string name="error_local_network">اسمح بالوصول إلى الشبكة المحلية حتى يتمكن LockIn من الاتصال بالخادم.</string>
+    <string name="error_session_expired">انتهت الجلسة، يرجى تسجيل الدخول من جديد</string>
+    <string name="error_generic">حدث خطأ ما</string>
+    <string name="error_time_order">يجب أن يكون وقت النهاية بعد وقت البداية</string>
+    <string name="error_range">بين %1$d و %2$d</string>
+
+    <!-- Auth -->
+    <string name="login_title">تسجيل الدخول</string>
+    <string name="register_title">إنشاء حساب</string>
+    <string name="hint_full_name">الاسم الكامل</string>
+    <string name="hint_email">البريد الإلكتروني</string>
+    <string name="hint_password">كلمة المرور</string>
+    <string name="hint_confirm_password">تأكيد كلمة المرور</string>
+    <string name="btn_login">دخول</string>
+    <string name="btn_register">تسجيل</string>
+    <string name="link_to_register">ليس لديك حساب؟ سجّل الآن</string>
+    <string name="link_to_login">لديك حساب؟ سجّل الدخول</string>
+    <string name="logout_title">تسجيل الخروج</string>
+    <string name="logout_message">هل تريد تسجيل الخروج؟</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_planning">الجدول</string>
+    <string name="nav_focus">تركيز</string>
+    <string name="nav_stats">الإحصائيات</string>
+
+    <!-- Home -->
+    <string name="home_welcome">مرحبًا،</string>
+    <string name="home_weekly_progress">تقدّم الأسبوع</string>
+    <string name="home_no_progress">أضف مهامًا إلى موادك لمتابعة تقدّمك.</string>
+    <plurals name="home_today_focus">
+        <item quantity="zero">اليوم: %1$d جولة · %2$s</item>
+        <item quantity="one">اليوم: %1$d جولة · %2$s</item>
+        <item quantity="two">اليوم: %1$d جولتان · %2$s</item>
+        <item quantity="few">اليوم: %1$d جولات · %2$s</item>
+        <item quantity="many">اليوم: %1$d جولة · %2$s</item>
+        <item quantity="other">اليوم: %1$d جولة · %2$s</item>
+    </plurals>
+    <string name="home_subjects">المواد</string>
+    <string name="home_recent">الأحدث</string>
+    <string name="home_see_all">عرض الكل</string>
+    <string name="home_no_tasks">لا توجد مهام بعد.</string>
+    <string name="legend_percent">%1$s · %2$d%%</string>
+
+    <!-- Subjects -->
+    <string name="subject_new">مادة جديدة</string>
+    <string name="subject_edit">تعديل المادة</string>
+    <string name="hint_subject_name">اسم المادة</string>
+    <string name="subject_color">اللون</string>
+    <string name="subject_delete_message">حذف هذه المادة؟ سيتم الاحتفاظ بمهامها وأحداثها.</string>
+
+    <!-- Tasks -->
+    <string name="tasks_title">مهامي</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_todo">للإنجاز</string>
+    <string name="filter_in_progress">قيد الإنجاز</string>
+    <string name="filter_done">منجزة</string>
+    <string name="task_new">مهمة جديدة</string>
+    <string name="task_edit">تعديل المهمة</string>
+    <string name="hint_task_title">عنوان المهمة</string>
+    <string name="hint_task_description">الوصف (اختياري)</string>
+    <string name="label_subject">المادة</string>
+    <string name="label_priority">الأولوية</string>
+    <string name="label_due_date">آخر أجل</string>
+    <string name="label_pomodoros">عدد البومودورو المقدّر</string>
+    <string name="priority_low">منخفضة</string>
+    <string name="priority_medium">متوسطة</string>
+    <string name="priority_high">عالية</string>
+    <string name="no_subject">بدون مادة</string>
+    <string name="no_due_date">بدون تاريخ</string>
+    <string name="clear_date">مسح التاريخ</string>
+    <string name="task_progress">%1$d/%2$d منجزة</string>
+    <string name="task_delete_message">حذف هذه المهمة؟</string>
+    <string name="tasks_empty">لا توجد مهام هنا.</string>
+
+    <!-- Planning -->
+    <string name="planning_title">الجدول</string>
+    <string name="planning_empty">لا شيء مبرمج في هذا اليوم.</string>
+    <string name="event_new">حدث جديد</string>
+    <string name="event_edit">تعديل الحدث</string>
+    <string name="hint_event_title">العنوان</string>
+    <string name="label_type">النوع</string>
+    <string name="type_course">درس</string>
+    <string name="type_revision">مراجعة</string>
+    <string name="type_exam">امتحان</string>
+    <string name="label_date">التاريخ</string>
+    <string name="label_start">البداية</string>
+    <string name="label_end">النهاية</string>
+    <string name="hint_location">المكان (اختياري)</string>
+    <string name="label_reminder">تذكير</string>
+    <string name="event_delete_message">حذف هذا الحدث؟</string>
+    <string name="time_range">%1$s – %2$s</string>
+    <string-array name="reminder_options">
+        <item>بدون تذكير</item>
+        <item>قبل 10 دقائق</item>
+        <item>قبل 30 دقيقة</item>
+        <item>قبل ساعة</item>
+        <item>قبل يوم</item>
+    </string-array>
+
+    <!-- Focus -->
+    <string name="phase_focus">تركيز</string>
+    <string name="phase_short_break">استراحة قصيرة</string>
+    <string name="phase_long_break">استراحة طويلة</string>
+    <string name="focus_auto_start">بدء تلقائي</string>
+    <string name="focus_rounds">الجولات</string>
+    <string name="focus_task">المهمة</string>
+    <string name="focus_no_task">بدون مهمة</string>
+    <string name="btn_start">ابدأ</string>
+    <string name="btn_pause">إيقاف مؤقت</string>
+    <string name="btn_resume">استئناف</string>
+    <string name="btn_quit">خروج</string>
+    <string name="focus_quit_title">مغادرة الجلسة؟</string>
+    <string name="focus_quit_message">سيتم حفظ الجلسة الحالية كغير مكتملة.</string>
+    <string name="focus_done_focus">أحسنت! انتهت الجولة، حان وقت الاستراحة.</string>
+    <string name="focus_done_break">انتهت الاستراحة، لنعد إلى العمل!</string>
+    <string name="settings_title">إعدادات المؤقّت</string>
+    <string name="settings_focus">التركيز (دقيقة)</string>
+    <string name="settings_short">استراحة قصيرة (دقيقة)</string>
+    <string name="settings_long">استراحة طويلة (دقيقة)</string>
+    <string name="settings_rounds">عدد الجولات قبل استراحة طويلة</string>
+    <string name="settings_goal">الهدف اليومي (جولات)</string>
+
+    <!-- Statistics -->
+    <string name="stats_title">الإحصائيات</string>
+    <string name="range_day">يوم</string>
+    <string name="range_week">أسبوع</string>
+    <string name="range_month">شهر</string>
+    <string name="stats_rounds">الجولات</string>
+    <string name="stats_focus_time">وقت التركيز</string>
+    <string name="stats_breakdown">التوزيع</string>
+    <string name="stats_tasks_done">المهام المنجزة</string>
+    <string name="stats_distractions">مرات التشتّت</string>
+    <string name="value_fraction">%1$d/%2$d</string>
+    <string name="duration_hours_minutes">%1$d س %2$d د</string>
+    <string name="duration_minutes">%1$d د</string>
+    <string name="week_label">أ%1$d</string>
+    <string-array name="days_short">
+        <item>إث</item>
+        <item>ثل</item>
+        <item>أر</item>
+        <item>خم</item>
+        <item>جم</item>
+        <item>سب</item>
+        <item>أح</item>
+    </string-array>
+
+    <!-- Notifications -->
+    <string name="channel_reminders">التذكيرات</string>
+    <string name="channel_reminders_desc">تذكيرات الدروس والمراجعات والامتحانات والمهام</string>
+    <string name="channel_focus">وضع التركيز</string>
+    <string name="channel_focus_desc">نهاية المؤقّت وتنبيهات التشتّت</string>
+    <string name="notif_distraction_title">أنت في جلسة تركيز!</string>
+    <string name="notif_distraction_text">عد إلى LockIn لإكمال جولتك.</string>
+    <string name="notif_focus_end_title">انتهى المؤقّت</string>
+    <string name="notif_focus_end_text">انتهت جولة التركيز، خذ استراحة.</string>
+    <string name="notif_break_end_text">انتهت الاستراحة، هل أنت مستعد للجولة التالية؟</string>
+    <string name="notif_event_text">%1$s على الساعة %2$s</string>
+    <string name="notif_task_title">موعد التسليم اليوم</string>
+    <string name="notifications_disabled">التذكيرات معطّلة. فعّل الإشعارات من إعدادات الهاتف.</string>
+</resources>

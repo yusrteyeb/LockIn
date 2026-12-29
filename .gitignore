@@ -1,0 +1,21 @@
+# Android
+.gradle/
+.idea/
+**/build/
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Backend Maven
+**/target/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# System files
+.DS_Store
+Thumbs.db

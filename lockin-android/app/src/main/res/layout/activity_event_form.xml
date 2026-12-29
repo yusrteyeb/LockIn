@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/LockIn.Screen"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/top_bar"
+        layout="@layout/view_top_bar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/screen_padding">
+
+            <EditText
+                android:id="@+id/et_title"
+                style="@style/LockIn.Input"
+                android:hint="@string/hint_event_title"
+                android:importantForAutofill="no"
+                android:inputType="textCapSentences"
+                android:maxLength="100" />
+
+            <TextView
+                style="@style/LockIn.Text.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_type" />
+
+            <RadioGroup
+                android:id="@+id/rg_type"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:checkedButton="@id/rb_course"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/rb_course"
+                    style="@style/LockIn.Radio"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/type_course" />
+
+                <RadioButton
+                    android:id="@+id/rb_revision"
+                    style="@style/LockIn.Radio"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/type_revision" />
+
+                <RadioButton
+                    android:id="@+id/rb_exam"
+                    style="@style/LockIn.Radio"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/type_exam" />
+            </RadioGroup>
+
+            <TextView
+                style="@style/LockIn.Text.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_subject" />
+
+            <Spinner
+                android:id="@+id/spinner_subject"
+                style="@style/LockIn.Spinner" />
+
+            <TextView
+                style="@style/LockIn.Text.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_date" />
+
+            <TextView
+                android:id="@+id/tv_date"
+                style="@style/LockIn.Picker" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/spacing_s"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/LockIn.Text.Label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_start" />
+
+                    <TextView
+                        android:id="@+id/tv_start"
+                        style="@style/LockIn.Picker" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/spacing_s"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/LockIn.Text.Label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_end" />
+
+                    <TextView
+                        android:id="@+id/tv_end"
+                        style="@style/LockIn.Picker" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/et_location"
+                style="@style/LockIn.Input"
+                android:layout_marginTop="@dimen/spacing_m"
+                android:hint="@string/hint_location"
+                android:importantForAutofill="no"
+                android:inputType="textCapSentences"
+                android:maxLength="100" />
+
+            <TextView
+                style="@style/LockIn.Text.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_reminder" />
+
+            <Spinner
+                android:id="@+id/spinner_reminder"
+                style="@style/LockIn.Spinner" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_save"
+                style="@style/LockIn.Button.Primary"
+                android:layout_width="match_parent"
+                android:layout_marginTop="@dimen/spacing_xl"
+                android:text="@string/btn_save" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_delete"
+                style="@style/LockIn.Button.Danger"
+                android:layout_width="match_parent"
+                android:layout_marginTop="@dimen/spacing_m"
+                android:text="@string/btn_delete"
+                android:visibility="gone" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

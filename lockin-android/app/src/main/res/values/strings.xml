@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Default language: French -->
+<resources>
+    <string name="app_name" translatable="false">LockIn</string>
+    <string name="tagline">Planifie ta journée, concentre-toi, progresse.</string>
+
+    <!-- Common -->
+    <string name="btn_save">Enregistrer</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="btn_delete">Supprimer</string>
+    <string name="btn_edit">Modifier</string>
+    <string name="cd_back">Retour</string>
+    <string name="cd_settings">Réglages</string>
+    <string name="cd_logout">Se déconnecter</string>
+    <string name="cd_toggle_done">Marquer comme terminée</string>
+    <string name="cd_prev_week">Semaine précédente</string>
+    <string name="cd_decrease">Diminuer</string>
+    <string name="cd_increase">Augmenter</string>
+    <string name="cd_next_week">Semaine suivante</string>
+
+    <!-- Errors -->
+    <string name="error_required">Champ obligatoire</string>
+    <string name="error_email">Adresse e-mail invalide</string>
+    <string name="error_password_short">Au moins 6 caractères</string>
+    <string name="error_password_match">Les mots de passe ne correspondent pas</string>
+    <string name="error_name">Lettres uniquement</string>
+    <string name="error_login">E-mail ou mot de passe incorrect</string>
+    <string name="error_network">Impossible de joindre le serveur</string>
+    <string name="error_local_network">Autorise l\'accès au réseau local pour joindre le serveur LockIn.</string>
+    <string name="error_session_expired">Session expirée, reconnecte-toi</string>
+    <string name="error_generic">Une erreur est survenue</string>
+    <string name="error_time_order">L\'heure de fin doit être après le début</string>
+    <string name="error_range">Entre %1$d et %2$d</string>
+
+    <!-- Auth -->
+    <string name="login_title">Connexion</string>
+    <string name="register_title">Créer un compte</string>
+    <string name="hint_full_name">Nom complet</string>
+    <string name="hint_email">Adresse e-mail</string>
+    <string name="hint_password">Mot de passe</string>
+    <string name="hint_confirm_password">Confirmer le mot de passe</string>
+    <string name="btn_login">Se connecter</string>
+    <string name="btn_register">S\'inscrire</string>
+    <string name="link_to_register">Pas encore de compte ? Inscris-toi</string>
+    <string name="link_to_login">Déjà un compte ? Connecte-toi</string>
+    <string name="logout_title">Déconnexion</string>
+    <string name="logout_message">Veux-tu te déconnecter ?</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Accueil</string>
+    <string name="nav_planning">Planning</string>
+    <string name="nav_focus">Focus</string>
+    <string name="nav_stats">Statistiques</string>
+
+    <!-- Home -->
+    <string name="home_welcome">Bienvenue,</string>
+    <string name="home_weekly_progress">Progression de la semaine</string>
+    <string name="home_no_progress">Ajoute des tâches à tes matières pour suivre ta progression.</string>
+    <plurals name="home_today_focus">
+        <item quantity="one">Aujourd\'hui : %1$d round · %2$s</item>
+        <item quantity="many">Aujourd\'hui : %1$d rounds · %2$s</item>
+        <item quantity="other">Aujourd\'hui : %1$d rounds · %2$s</item>
+    </plurals>
+    <string name="home_subjects">Matières</string>
+    <string name="home_recent">Récent</string>
+    <string name="home_see_all">Voir tout</string>
+    <string name="home_no_tasks">Aucune tâche pour l\'instant.</string>
+    <string name="legend_percent">%1$s · %2$d%%</string>
+
+    <!-- Subjects -->
+    <string name="subject_new">Nouvelle matière</string>
+    <string name="subject_edit">Modifier la matière</string>
+    <string name="hint_subject_name">Nom de la matière</string>
+    <string name="subject_color">Couleur</string>
+    <string name="subject_delete_message">Supprimer cette matière ? Ses tâches et événements seront conservés.</string>
+
+    <!-- Tasks -->
+    <string name="tasks_title">Mes tâches</string>
+    <string name="filter_all">Toutes</string>
+    <string name="filter_todo">À faire</string>
+    <string name="filter_in_progress">En cours</string>
+    <string name="filter_done">Terminées</string>
+    <string name="task_new">Nouvelle tâche</string>
+    <string name="task_edit">Modifier la tâche</string>
+    <string name="hint_task_title">Titre de la tâche</string>
+    <string name="hint_task_description">Description (optionnelle)</string>
+    <string name="label_subject">Matière</string>
+    <string name="label_priority">Priorité</string>
+    <string name="label_due_date">Date limite</string>
+    <string name="label_pomodoros">Pomodoros estimés</string>
+    <string name="priority_low">Basse</string>
+    <string name="priority_medium">Moyenne</string>
+    <string name="priority_high">Haute</string>
+    <string name="no_subject">Aucune matière</string>
+    <string name="no_due_date">Aucune date</string>
+    <string name="clear_date">Effacer la date</string>
+    <string name="task_progress">%1$d/%2$d terminés</string>
+    <string name="task_delete_message">Supprimer cette tâche ?</string>
+    <string name="tasks_empty">Aucune tâche ici.</string>
+
+    <!-- Planning -->
+    <string name="planning_title">Planning</string>
+    <string name="planning_empty">Rien de prévu ce jour-là.</string>
+    <string name="event_new">Nouvel événement</string>
+    <string name="event_edit">Modifier l\'événement</string>
+    <string name="hint_event_title">Titre</string>
+    <string name="label_type">Type</string>
+    <string name="type_course">Cours</string>
+    <string name="type_revision">Révision</string>
+    <string name="type_exam">Examen</string>
+    <string name="label_date">Date</string>
+    <string name="label_start">Début</string>
+    <string name="label_end">Fin</string>
+    <string name="hint_location">Lieu (optionnel)</string>
+    <string name="label_reminder">Rappel</string>
+    <string name="event_delete_message">Supprimer cet événement ?</string>
+    <string name="time_range">%1$s – %2$s</string>
+    <string-array name="reminder_options">
+        <item>Aucun rappel</item>
+        <item>10 min avant</item>
+        <item>30 min avant</item>
+        <item>1 h avant</item>
+        <item>1 jour avant</item>
+    </string-array>
+
+    <!-- Focus -->
+    <string name="phase_focus">Focus</string>
+    <string name="phase_short_break">Pause courte</string>
+    <string name="phase_long_break">Pause longue</string>
+    <string name="focus_auto_start">Démarrage auto</string>
+    <string name="focus_rounds">Rounds</string>
+    <string name="focus_task">Tâche</string>
+    <string name="focus_no_task">Sans tâche</string>
+    <string name="btn_start">Démarrer</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_resume">Reprendre</string>
+    <string name="btn_quit">Quitter</string>
+    <string name="focus_quit_title">Quitter la séance ?</string>
+    <string name="focus_quit_message">La séance en cours sera enregistrée comme non terminée.</string>
+    <string name="focus_done_focus">Bravo ! Round terminé, place à la pause.</string>
+    <string name="focus_done_break">Pause terminée, on s\'y remet !</string>
+    <string name="settings_title">Réglages du minuteur</string>
+    <string name="settings_focus">Focus (min)</string>
+    <string name="settings_short">Pause courte (min)</string>
+    <string name="settings_long">Pause longue (min)</string>
+    <string name="settings_rounds">Rounds avant une pause longue</string>
+    <string name="settings_goal">Objectif quotidien (rounds)</string>
+
+    <!-- Statistics -->
+    <string name="stats_title">Statistiques</string>
+    <string name="range_day">Jour</string>
+    <string name="range_week">Semaine</string>
+    <string name="range_month">Mois</string>
+    <string name="stats_rounds">Rounds</string>
+    <string name="stats_focus_time">Temps de focus</string>
+    <string name="stats_breakdown">Répartition</string>
+    <string name="stats_tasks_done">Tâches terminées</string>
+    <string name="stats_distractions">Distractions</string>
+    <string name="value_fraction">%1$d/%2$d</string>
+    <string name="duration_hours_minutes">%1$dh %2$dm</string>
+    <string name="duration_minutes">%1$d min</string>
+    <string name="week_label">S%1$d</string>
+    <string-array name="days_short">
+        <item>Lun</item>
+        <item>Mar</item>
+        <item>Mer</item>
+        <item>Jeu</item>
+        <item>Ven</item>
+        <item>Sam</item>
+        <item>Dim</item>
+    </string-array>
+
+    <!-- Notifications -->
+    <string name="channel_reminders">Rappels</string>
+    <string name="channel_reminders_desc">Rappels des cours, révisions, examens et tâches</string>
+    <string name="channel_focus">Mode focus</string>
+    <string name="channel_focus_desc">Fin du minuteur et alertes de distraction</string>
+    <string name="notif_distraction_title">Tu es en pleine séance de focus !</string>
+    <string name="notif_distraction_text">Reviens sur LockIn pour terminer ton round.</string>
+    <string name="notif_focus_end_title">Minuteur terminé</string>
+    <string name="notif_focus_end_text">Round de focus terminé, prends une pause.</string>
+    <string name="notif_break_end_text">Pause terminée, prêt pour le prochain round ?</string>
+    <string name="notif_event_text">%1$s à %2$s</string>
+    <string name="notif_task_title">À rendre aujourd\'hui</string>
+    <string name="notifications_disabled">Les rappels sont désactivés. Active les notifications dans les réglages du téléphone.</string>
+</resources>

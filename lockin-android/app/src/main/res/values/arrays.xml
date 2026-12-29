@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colours the user can pick for a subject -->
+    <array name="subject_colors">
+        <item>@color/accent_indigo</item>
+        <item>@color/accent_green</item>
+        <item>@color/accent_cyan</item>
+        <item>@color/accent_orange</item>
+        <item>@color/accent_pink</item>
+        <item>@color/accent_purple</item>
+    </array>
+
+    <!-- Minutes before an event; same order as R.array.reminder_options -->
+    <integer-array name="reminder_values">
+        <item>0</item>
+        <item>10</item>
+        <item>30</item>
+        <item>60</item>
+        <item>1440</item>
+    </integer-array>
+</resources>

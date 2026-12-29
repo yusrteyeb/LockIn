@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="RingProgressView">
+        <attr name="ringStrokeWidth" format="dimension" />
+        <attr name="ringTrackColor" format="color" />
+        <attr name="ringStartColor" format="color" />
+        <attr name="ringEndColor" format="color" />
+    </declare-styleable>
+</resources>

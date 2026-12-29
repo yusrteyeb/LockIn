@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Input background with a dropdown arrow at the end -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/bg_input" />
+    <item
+        android:width="@dimen/icon_size"
+        android:height="@dimen/icon_size"
+        android:end="@dimen/spacing_m"
+        android:gravity="center_vertical|end"
+        android:drawable="@drawable/ic_expand" />
+</layer-list>

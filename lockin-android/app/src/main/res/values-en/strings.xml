@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English -->
+<resources>
+    <string name="tagline">Plan your day, lock in, get better.</string>
+
+    <!-- Common -->
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_edit">Edit</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_logout">Log out</string>
+    <string name="cd_toggle_done">Mark as done</string>
+    <string name="cd_prev_week">Previous week</string>
+    <string name="cd_decrease">Decrease</string>
+    <string name="cd_increase">Increase</string>
+    <string name="cd_next_week">Next week</string>
+
+    <!-- Errors -->
+    <string name="error_required">Required field</string>
+    <string name="error_email">Invalid email address</string>
+    <string name="error_password_short">At least 6 characters</string>
+    <string name="error_password_match">Passwords do not match</string>
+    <string name="error_name">Letters only</string>
+    <string name="error_login">Wrong email or password</string>
+    <string name="error_network">Cannot reach the server</string>
+    <string name="error_local_network">Allow local network access so LockIn can reach its server.</string>
+    <string name="error_session_expired">Session expired, please log in again</string>
+    <string name="error_generic">Something went wrong</string>
+    <string name="error_time_order">End time must be after start time</string>
+    <string name="error_range">Between %1$d and %2$d</string>
+
+    <!-- Auth -->
+    <string name="login_title">Log in</string>
+    <string name="register_title">Create an account</string>
+    <string name="hint_full_name">Full name</string>
+    <string name="hint_email">Email address</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="btn_login">Log in</string>
+    <string name="btn_register">Sign up</string>
+    <string name="link_to_register">No account yet? Sign up</string>
+    <string name="link_to_login">Already have an account? Log in</string>
+    <string name="logout_title">Log out</string>
+    <string name="logout_message">Do you want to log out?</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_planning">Planning</string>
+    <string name="nav_focus">Focus</string>
+    <string name="nav_stats">Statistics</string>
+
+    <!-- Home -->
+    <string name="home_welcome">Welcome,</string>
+    <string name="home_weekly_progress">Weekly progress</string>
+    <string name="home_no_progress">Add tasks to your subjects to track your progress.</string>
+    <plurals name="home_today_focus">
+        <item quantity="one">Today: %1$d round · %2$s</item>
+        <item quantity="other">Today: %1$d rounds · %2$s</item>
+    </plurals>
+    <string name="home_subjects">Subjects</string>
+    <string name="home_recent">Recent</string>
+    <string name="home_see_all">See all</string>
+    <string name="home_no_tasks">No tasks yet.</string>
+    <string name="legend_percent">%1$s · %2$d%%</string>
+
+    <!-- Subjects -->
+    <string name="subject_new">New subject</string>
+    <string name="subject_edit">Edit subject</string>
+    <string name="hint_subject_name">Subject name</string>
+    <string name="subject_color">Colour</string>
+    <string name="subject_delete_message">Delete this subject? Its tasks and events will be kept.</string>
+
+    <!-- Tasks -->
+    <string name="tasks_title">My tasks</string>
+    <string name="filter_all">All</string>
+    <string name="filter_todo">To do</string>
+    <string name="filter_in_progress">In progress</string>
+    <string name="filter_done">Done</string>
+    <string name="task_new">New task</string>
+    <string name="task_edit">Edit task</string>
+    <string name="hint_task_title">Task title</string>
+    <string name="hint_task_description">Description (optional)</string>
+    <string name="label_subject">Subject</string>
+    <string name="label_priority">Priority</string>
+    <string name="label_due_date">Due date</string>
+    <string name="label_pomodoros">Estimated pomodoros</string>
+    <string name="priority_low">Low</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_high">High</string>
+    <string name="no_subject">No subject</string>
+    <string name="no_due_date">No date</string>
+    <string name="clear_date">Clear date</string>
+    <string name="task_progress">%1$d/%2$d completed</string>
+    <string name="task_delete_message">Delete this task?</string>
+    <string name="tasks_empty">No tasks here.</string>
+
+    <!-- Planning -->
+    <string name="planning_title">Planning</string>
+    <string name="planning_empty">Nothing planned that day.</string>
+    <string name="event_new">New event</string>
+    <string name="event_edit">Edit event</string>
+    <string name="hint_event_title">Title</string>
+    <string name="label_type">Type</string>
+    <string name="type_course">Course</string>
+    <string name="type_revision">Revision</string>
+    <string name="type_exam">Exam</string>
+    <string name="label_date">Date</string>
+    <string name="label_start">Start</string>
+    <string name="label_end">End</string>
+    <string name="hint_location">Place (optional)</string>
+    <string name="label_reminder">Reminder</string>
+    <string name="event_delete_message">Delete this event?</string>
+    <string name="time_range">%1$s – %2$s</string>
+    <string-array name="reminder_options">
+        <item>No reminder</item>
+        <item>10 min before</item>
+        <item>30 min before</item>
+        <item>1 h before</item>
+        <item>1 day before</item>
+    </string-array>
+
+    <!-- Focus -->
+    <string name="phase_focus">Focus</string>
+    <string name="phase_short_break">Short break</string>
+    <string name="phase_long_break">Long break</string>
+    <string name="focus_auto_start">Auto start</string>
+    <string name="focus_rounds">Rounds</string>
+    <string name="focus_task">Task</string>
+    <string name="focus_no_task">No task</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_resume">Resume</string>
+    <string name="btn_quit">Quit</string>
+    <string name="focus_quit_title">Quit the session?</string>
+    <string name="focus_quit_message">The current session will be saved as not completed.</string>
+    <string name="focus_done_focus">Well done! Round finished, time for a break.</string>
+    <string name="focus_done_break">Break over, back to work!</string>
+    <string name="settings_title">Timer settings</string>
+    <string name="settings_focus">Focus (min)</string>
+    <string name="settings_short">Short break (min)</string>
+    <string name="settings_long">Long break (min)</string>
+    <string name="settings_rounds">Rounds before a long break</string>
+    <string name="settings_goal">Daily goal (rounds)</string>
+
+    <!-- Statistics -->
+    <string name="stats_title">Statistics</string>
+    <string name="range_day">Day</string>
+    <string name="range_week">Week</string>
+    <string name="range_month">Month</string>
+    <string name="stats_rounds">Rounds</string>
+    <string name="stats_focus_time">Focus time</string>
+    <string name="stats_breakdown">Breakdown</string>
+    <string name="stats_tasks_done">Tasks completed</string>
+    <string name="stats_distractions">Distractions</string>
+    <string name="value_fraction">%1$d/%2$d</string>
+    <string name="duration_hours_minutes">%1$dh %2$dm</string>
+    <string name="duration_minutes">%1$d min</string>
+    <string name="week_label">W%1$d</string>
+    <string-array name="days_short">
+        <item>Mon</item>
+        <item>Tue</item>
+        <item>Wed</item>
+        <item>Thu</item>
+        <item>Fri</item>
+        <item>Sat</item>
+        <item>Sun</item>
+    </string-array>
+
+    <!-- Notifications -->
+    <string name="channel_reminders">Reminders</string>
+    <string name="channel_reminders_desc">Reminders for courses, revisions, exams and tasks</string>
+    <string name="channel_focus">Focus mode</string>
+    <string name="channel_focus_desc">Timer end and distraction alerts</string>
+    <string name="notif_distraction_title">You are in a focus session!</string>
+    <string name="notif_distraction_text">Come back to LockIn to finish your round.</string>
+    <string name="notif_focus_end_title">Timer finished</string>
+    <string name="notif_focus_end_text">Focus round done, take a break.</string>
+    <string name="notif_break_end_text">Break over, ready for the next round?</string>
+    <string name="notif_event_text">%1$s at %2$s</string>
+    <string name="notif_task_title">Due today</string>
+    <string name="notifications_disabled">Reminders are off. Turn on notifications in the phone settings.</string>
+</resources>

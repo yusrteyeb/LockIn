@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Backgrounds -->
+    <color name="bg_main">#1F2025</color>
+    <color name="bg_card">#2A2B31</color>
+    <color name="bg_card_alt">#33343B</color>
+    <color name="ring_track">#26272C</color>
+
+    <!-- Accents (gradient cyan → blue) -->
+    <color name="accent_cyan">#4DF0E0</color>
+    <color name="accent_blue">#56C8FF</color>
+    <color name="accent_indigo">#4F7CF7</color>
+    <color name="accent_green">#7CF0B4</color>
+    <color name="accent_orange">#FFB86B</color>
+    <color name="accent_pink">#FF7EB6</color>
+    <color name="accent_purple">#A78BFA</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8E8F98</color>
+    <color name="text_on_accent">#1F2025</color>
+
+    <!-- States -->
+    <color name="danger">#FF6B6B</color>
+    <color name="divider">#33343B</color>
+
+    <!-- Planning event types -->
+    <color name="type_course">#4F7CF7</color>
+    <color name="type_revision">#7CF0B4</color>
+    <color name="type_exam">#FF6B6B</color>
+
+    <!-- Task priorities -->
+    <color name="priority_low">#8E8F98</color>
+    <color name="priority_medium">#FFB86B</color>
+    <color name="priority_high">#FF6B6B</color>
+</resources>

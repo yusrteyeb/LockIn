@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A task card (Home "Recent" and the task list) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/spacing_s"
+    android:background="@drawable/bg_card"
+    android:foreground="?attr/selectableItemBackground"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="@dimen/spacing_m">
+
+    <FrameLayout
+        android:id="@+id/icon_box"
+        android:layout_width="@dimen/icon_box"
+        android:layout_height="@dimen/icon_box"
+        android:background="@drawable/bg_icon_box">
+
+        <ImageView
+            android:layout_width="@dimen/icon_size"
+            android:layout_height="@dimen/icon_size"
+            android:layout_gravity="center"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_book"
+            app:tint="@color/text_primary" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/spacing_m"
+        android:layout_marginEnd="@dimen/spacing_s"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <View
+                android:id="@+id/priority_dot"
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:layout_marginEnd="@dimen/spacing_s"
+                android:background="@drawable/bg_dot" />
+
+            <TextView
+                android:id="@+id/tv_title"
+                android:textAlignment="viewStart"
+                style="@style/LockIn.Text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:fontFamily="sans-serif-medium"
+                android:maxLines="1"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_s"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tv_subject"
+                style="@style/LockIn.Text.Small"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/spacing_s"
+                android:background="@drawable/bg_chip"
+                android:maxLines="1"
+                android:paddingStart="@dimen/spacing_s"
+                android:paddingTop="2dp"
+                android:paddingEnd="@dimen/spacing_s"
+                android:paddingBottom="2dp" />
+
+            <TextView
+                android:id="@+id/tv_meta"
+                style="@style/LockIn.Text.Small"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/btn_check"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:background="@drawable/bg_check"
+        android:contentDescription="@string/cd_toggle_done"
+        android:padding="4dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_check"
+        app:tint="@color/text_on_accent" />
+</LinearLayout>

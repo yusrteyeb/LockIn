@@ -1,0 +1,83 @@
+### LockIn API: manual tests (IntelliJ HTTP client or the VS Code "REST Client" extension)
+### Run the requests top to bottom. After "login", copy the token into @token below.
+
+@base = http://localhost:8080/api
+@token = paste-token-here
+
+### Register
+POST {{base}}/auth/register
+Content-Type: application/json
+
+{"fullName": "Yusur Student", "email": "student@lockin.tn", "password": "secret1"}
+
+### Login (returns the token)
+POST {{base}}/auth/login
+Content-Type: application/json
+
+{"email": "student@lockin.tn", "password": "secret1"}
+
+### Who am I
+GET {{base}}/auth/me
+Authorization: Bearer {{token}}
+
+### Create a subject
+POST {{base}}/subjects
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"name": "Programmation Android", "colorHex": "#4F7CF7"}
+
+### List subjects
+GET {{base}}/subjects
+Authorization: Bearer {{token}}
+
+### Create a task (subjectId from the previous answer)
+POST {{base}}/tasks
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"title": "Finish TP 2", "description": "Exercises 2 and 3", "subjectId": 1,
+ "priority": "HIGH", "dueDate": "2026-12-15", "estimatedPomodoros": 4}
+
+### List open tasks
+GET {{base}}/tasks?status=TODO
+Authorization: Bearer {{token}}
+
+### Mark task 1 as done
+PATCH {{base}}/tasks/1/status
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"status": "DONE"}
+
+### Add a planning event
+POST {{base}}/events
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"title": "Cours Android", "type": "COURSE", "subjectId": 1, "date": "2026-12-09",
+ "startTime": "08:30", "endTime": "10:00", "location": "Amphi A", "reminderMinutes": 15}
+
+### Planning of the week
+GET {{base}}/events?from=2026-12-07&to=2026-12-13
+Authorization: Bearer {{token}}
+
+### Record a finished focus round on task 1
+POST {{base}}/sessions
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"taskId": 1, "type": "FOCUS", "plannedMinutes": 25, "actualSeconds": 1500, "completed": true,
+ "distractions": 1, "startedAt": "2026-12-08T10:00:00", "endedAt": "2026-12-08T10:25:00"}
+
+### Weekly statistics
+GET {{base}}/stats?range=WEEK
+Authorization: Bearer {{token}}
+
+### Home overview
+GET {{base}}/stats/overview
+Authorization: Bearer {{token}}
+
+### Logout
+POST {{base}}/auth/logout
+Authorization: Bearer {{token}}

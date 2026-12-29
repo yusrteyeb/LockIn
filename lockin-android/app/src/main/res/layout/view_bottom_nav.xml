@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bottom bar shared by the 4 tabs (included by each tab layout) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/bottom_nav"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/bottom_nav_height"
+    android:background="@drawable/bg_bottom_nav"
+    android:orientation="horizontal"
+    android:paddingTop="@dimen/spacing_s"
+    android:paddingBottom="@dimen/spacing_s">
+
+    <TextView
+        android:id="@+id/nav_home"
+        style="@style/LockIn.NavItem"
+        app:drawableTopCompat="@drawable/ic_home"
+        android:text="@string/nav_home" />
+
+    <TextView
+        android:id="@+id/nav_planning"
+        style="@style/LockIn.NavItem"
+        app:drawableTopCompat="@drawable/ic_planning"
+        android:text="@string/nav_planning" />
+
+    <TextView
+        android:id="@+id/nav_focus"
+        style="@style/LockIn.NavItem"
+        app:drawableTopCompat="@drawable/ic_focus"
+        android:text="@string/nav_focus" />
+
+    <TextView
+        android:id="@+id/nav_stats"
+        style="@style/LockIn.NavItem"
+        app:drawableTopCompat="@drawable/ic_stats"
+        android:text="@string/nav_stats" />
+</LinearLayout>
